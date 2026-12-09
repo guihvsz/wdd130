@@ -67,7 +67,7 @@
 
   .a-grid{
    display: grid;
-   grid-template-rows: 55px 130px;
+   grid-template-rows: 55px 140px;
    grid-template-columns: repeat(3, 1fr);
    justify-items: center;
    align-items: center;
@@ -75,7 +75,7 @@
   }
 
   figure img{
-    width: 160px;
+    width: 130px;
     height: auto;
   }
 
