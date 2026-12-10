@@ -6,15 +6,16 @@
     <title>Home</title>
     <meta name="description" content="Our home page. Here you will find our purpose and you will be able to contact us and to get a trip.">
     <meta name="author" content="Guilherme Henrique Viana Souza">
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 <body>
     <header class="top-grid">
-        <img src="images/z-raftingcompas.jpg" alt="Our logo">
+        <img src="images/rafting.png" alt="Our logo">
         <nav class="line-flex">
-            <a class="line-flex-item" href="index.html">Home</a>
-            <a class="line-flex-item" href="about.html">About Us</a>
-            <a class="line-flex-item" href="trips.html">Trips</a>
-            <a class="line-flex-item" href="contact.html">Contact Us</a>
+            <a class="line-flex-item" href="index.html" target="_blank">Home</a>
+            <a class="line-flex-item" href="about.html" target="_blank">About Us</a>
+            <a class="line-flex-item" href="trips.html" target="_blank">Trips</a>
+            <a class="line-flex-item" href="contact.html" target="_blank">Contact Us</a>
         </nav>
     </header>
 
@@ -29,39 +30,35 @@
                 <p>Our porpuse is bring funny moments to you and to your family. Join with us in this adventure and let us show to you and your family the amazing beatiful of nature. You can choose the type of your adventure, we have all the levels of raftings.</p>
             </article>
         </div>
-
-        <section class="h-grid">
-            <h2 class="h21">History</h2>
-            <p class="p1">Thinking on bring happy moments, these company was builded. </p>
-            <img src="images/history-image.jpg" alt="Our roots">
-            <p class="p2">Thinking on bring happy moments, these company was builded.</p>
+        <div class="sub-trips">
+        <form class="form-edit">
+            <h2>Subscribe to receive exclusive offers and updates!</h2>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Full Name" class="name">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="123@byupathway.edu" class="name">
+            <label for="offers"><input type="checkbox" id="offers" name="offers" class="checkbox">Send me Offers!!</label>
+            <button type="submit">Subscribe.</button>
+        </form>
+        <section class="trip-design">
+            <h2>Our trips</h2>
+            <p>Know our trips and choose the best adventure for you!</p>
+            <a href="trips.html" target="_blank">Let's Go!!!</a>
         </section>
-        <section class="a-grid">
-            <h2 class="h22">Adventure Awaits You!</h2>
-            <figure class="a-grid-item">
-                <img src="images/adv-1.jpg" alt="People on a red boat">
-                <figcaption>For begginers</figcaption>
-            </figure>
-            
-            <figure>
-                <img src="images/adv-2.jpg" alt="A boat sorrounded by montains">
-                <figcaption>Classical Adventure</figcaption>
-            </figure>
-
-            <figure>
-                <img src="images/adv-3.jpg" alt="A boat in the middle of rocks">
-                <figcaption>The awekening</figcaption>
-            </figure>
-
-            <figure>
-                <img src="images/adv-4.jpg" alt="A river">
-                <figcaption>The Forbbiden River</figcaption>
-            </figure>
-
-            <figure>
-                <img src="images/adv-5.jpg" alt="A boat in a dangerous river">
-                <figcaption>Rebirth</figcaption>
-            </figure>
+        </div>
+        <section class="container">
+            <div class="c-item">
+                <img src="images/adv-1.jpg" alt="A boat in a river">
+                <h3>
+                    The Best Adventures Of Your Life
+                </h3>
+                <p>To provide the best experience, we have a capable team that will make your adventure unforgettable.</p>
+            </div>
+            <div class="c-item">
+                <img src="images/adv-3.jpg" alt="A dangerous river">
+                <h3>Affordable Prices</h3>
+                <p>Your only concern will be witch adventure you will choose. We have a lot of offers to bring to you an affortable adventure!</p>
+            </div>
         </section>
     </main>
 
